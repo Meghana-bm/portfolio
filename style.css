@@ -1,0 +1,86 @@
+:root {
+    --primary-color: #c92778;
+      --primary-color1: #d127d1 ;
+    --secondary-color: #fb8632;
+    --dark-bg: #242627;
+    --card-bg: #2e3033;  
+    --text:#bbb9b9;
+    --gradient: linear-gradient(90deg, rgb(188, 45, 227) 5%,rgb(163, 32, 234) 15%,  rgb(201, 22, 201) 30%,rgb(195, 21, 131) 50%);
+}
+body{
+    width:100vw;
+    height:100vh;
+    background-color: var(--dark-bg);
+}
+.text{
+    color:white;
+}
+.text:hover{
+    color:var(--primary-color)
+}
+.nav-bg{ 
+    background-color: var(--dark-bg);
+}
+.name{
+     background:var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.anime-txt{
+    white-space: nowrap;
+    overflow: hidden;
+    width:0;
+    animation: typing 4s steps(19,end)forwards,blink 0.7s step-end infinite;
+}
+@keyframes typing{
+    from{width:0;}
+    to{width:19ch;}
+}
+@keyframes blink{
+    50%{border-color: transparent;}
+}
+
+.profile{
+    width:15rem;
+    height: 15rem;
+    border-radius: 50%;
+}
+.text-color{
+    color:var(--text)
+}
+.card{
+    background-color: var(--card-bg);
+}
+.card:hover{
+      transform:scale(1.0);
+     box-shadow: 4px 4px 5px black;
+}
+.card-inner{
+   background-color: var(--dark-bg);
+}
+.progress1{
+    background: var(--gradient);
+}
+.circle{
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    background: var(--gradient);
+}
+.circle:hover{
+    transform:scale(1.0);
+    box-shadow: 5px 5px 5px rgb(41, 19, 62);
+}
+.box{
+    width:800px;
+    height:auto;
+}
+@media(max-width:600px){
+    .box{
+        width:320px;
+        height:auto;
+    }
+}
+.badge-bg{
+    background-color:var(--primary-color1);
+}
